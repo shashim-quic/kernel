@@ -1278,9 +1278,10 @@
 	status = "okay";
 
 	wcd9378c: codec@3,0 {
-		compatible = "qcom,wcd9378c", "sdw20217011000";
+		compatible = "sdw20217011000";
 		reg = <0 3>;
 
+		qcom,sdca-compliant;
 		pinctrl-0 = <&wcd_default>;
 		pinctrl-names = "default";
 
