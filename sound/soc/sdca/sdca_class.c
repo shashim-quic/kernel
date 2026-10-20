@@ -238,8 +238,10 @@ int sdca_class_probe(struct sdw_slave *sdw,
 	pm_runtime_get_noresume(dev);
 
 	ret = devm_pm_runtime_enable(dev);
-	if (ret)
+	if (ret) {
+		pm_runtime_put_sync(dev);
 		return ret;
+	}
 
 	ret = devm_add_action_or_reset(dev, sdca_class_cancel_boot_work, drv);
 	if (ret)
