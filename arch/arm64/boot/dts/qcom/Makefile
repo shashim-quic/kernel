@@ -536,6 +536,7 @@ dtb-$(CONFIG_ARCH_QCOM)	+= shikra-cqs-evk.dtb
 shikra-cqs-evk-el2-dtbs	:= shikra-cqs-evk.dtb shikra-el2.dtbo
 dtb-$(CONFIG_ARCH_QCOM)	+= shikra-cqs-evk-el2.dtb
 
+dtb-$(CONFIG_ARCH_QCOM)	+= shikra-cqs-evk-staging.dtbo
 dtb-$(CONFIG_ARCH_QCOM)	+= shikra-iqs-evk.dtb
 
 shikra-iqs-lt9611uxd-evk-dtbs		:= shikra-iqs-evk.dtb shikra-iqs-lt9611uxd-evk.dtbo
