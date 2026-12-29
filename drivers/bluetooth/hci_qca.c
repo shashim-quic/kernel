@@ -2528,6 +2528,7 @@ static int qca_serdev_probe(struct serdev_device *serdev)
 	case QCA_QCA2066:
 	case QCA_WCN6855:
 	case QCA_WCN7850:
+	case QCA_QCC2072:
 		/*
 		 * OF graph link is only present for BT devices attached through
 		 * the M.2 Key E connector.
@@ -2547,7 +2548,6 @@ static int qca_serdev_probe(struct serdev_device *serdev)
 			break;
 		}
 
-	case QCA_QCC2072:
 		if (!device_property_present(&serdev->dev, "enable-gpios")) {
 			/*
 			 * Backward compatibility with old DT sources. If the
